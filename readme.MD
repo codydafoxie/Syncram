@@ -21,8 +21,12 @@ a8P"Y88888P" P""Y88P"8888P'   8I   `Y8P""Y8888PP8P      `Y8P"Y8888P"`Y88P'   8I 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/codyposting)
 
 > Display what you are listening to on your Telegram profile.
+
+![alt text](attachments/photo_2025-10-21_19-46-16.jpg)
+
 ## How does it work?
 Here is a simple flowchart that explains how Syncram works.
+
 ![Flowchart](attachments/image-1.png)
 
 ## Setting everything up
