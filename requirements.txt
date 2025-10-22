@@ -1,0 +1,4 @@
+telethon
+pylast
+pytaglib
+toml
